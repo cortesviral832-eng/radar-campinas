@@ -1,0 +1,8 @@
+{
+  "cidade": "Campinas",
+  "sapl_base": "https://sapl-portal.campinas.sp.leg.br",
+  "inicio_mandato": "2025-01-01",
+  "subsidio_mensal": null,
+  "fonte_subsidio": "Portal da Transparência da Câmara Municipal de Campinas",
+  "minimo_repeticoes": 3
+}
